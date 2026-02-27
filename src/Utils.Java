@@ -1,5 +1,5 @@
 public class Utils {
     public static void printMessage() {
-        System.out.println("Hello from Utils class2!");
+        System.out.println("Hello from Utils class3!");
     }
 }
